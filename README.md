@@ -6,7 +6,7 @@ Scripts that turn CNSA's Tianwen-2 approach video of the asteroid 469219 Kamo'oa
 
 ## View it in your browser
 
-The full 47.6 M point cloud is viewable in 3D, streamed level by level with [Potree](https://github.com/potree/potree), at [huggingface.co/spaces/RonInDune/kamooalewa-3d](https://huggingface.co/spaces/RonInDune/kamooalewa-3d).
+Two interactive views are at [huggingface.co/spaces/RonInDune/kamooalewa-3d](https://huggingface.co/spaces/RonInDune/kamooalewa-3d): the full 47.6 M point cloud, streamed level by level with [Potree](https://github.com/potree/potree), and the surface mesh in three.js, unlit with the photo colours or shaded. The point cloud shows dark or see-through patches where areas were in shadow or seen too rarely to measure; the mesh spans those areas with an interpolated surface.
 
 ## Download the models
 
