@@ -4,6 +4,10 @@ Scripts that turn CNSA's Tianwen-2 approach video of the asteroid 469219 Kamo'oa
 
 ![Shaded six-view render of the Poisson mesh](docs/mesh_preview.png)
 
+## View it in your browser
+
+The full 47.6 M point cloud is viewable in 3D, streamed level by level with [Potree](https://github.com/potree/potree), at [huggingface.co/spaces/RonInDune/kamooalewa-3d](https://huggingface.co/spaces/RonInDune/kamooalewa-3d).
+
 ## Download the models
 
 The meshes, point clouds and COLMAP model are on Hugging Face at [RonInDune/kamooalewa-3d-reconstruction](https://huggingface.co/datasets/RonInDune/kamooalewa-3d-reconstruction) (3.5 GB in total). Start with `meshes/kamooalewa_poisson_2M.ply` (54 MB); the full 68 M-face mesh is 1.84 GB.
