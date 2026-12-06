@@ -19,3 +19,17 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+--------------------------------------------------------------------------------
+Third-party content: CNSA imagery
+
+The MIT License above applies only to the code in this repository.
+
+The source imagery, and the frames, masks, overlay readings and preview images
+derived from it, come from the Tianwen-2 mission of the China National Space
+Administration (CNSA), released by its Lunar Exploration and Space Engineering
+Center (PEC). Image credit: CNSA/PEC.
+
+Any use of the imagery, or of the 3D models reconstructed from it, must credit
+CNSA/PEC and is subject to CNSA's own terms. Those terms are not granted by this
+license.

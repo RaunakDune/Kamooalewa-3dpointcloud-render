@@ -78,4 +78,4 @@ python scripts/10_render_preview.py work/dense/kamooalewa_poisson_250k.ply docs/
 
 The source imagery is from the China National Space Administration (CNSA) and its Lunar Exploration and Space Engineering Center (PEC). Credit CNSA when you use the images or anything reconstructed from them.
 
-The code in this repository is released under the MIT License (see `LICENSE`). The license covers the code only, not the CNSA imagery.
+The code in this repository is released under the MIT License. `LICENSE` also carries the CNSA/PEC credit, which applies to the imagery, the files derived from it in `data/` and `docs/`, and the reconstructed models.
