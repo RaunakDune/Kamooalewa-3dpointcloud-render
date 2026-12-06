@@ -43,11 +43,16 @@ def main():
     r.write_text(out / "sparse_txt")
     r.export_PLY(out / "sparse_points.ply")
     X = np.array([p.xyz for p in r.points3D.values() if p.error < 1.5])
-    X = X[(np.abs(X) < 30).all(1)]
+    X = X[(np.abs(X) < 50).all(1)]
+    # One point per 0.25 m voxel, so the densely imaged close-up areas do not
+    # pull the principal axes away from the asteroid's real long direction.
+    _, keep = np.unique(np.floor(X / 0.25).astype(np.int64), axis=0, return_index=True)
+    X = X[keep]
     _, _, vt = np.linalg.svd(X - X.mean(0), full_matrices=False)
     Y = (X - X.mean(0)) @ vt.T
-    ext = np.percentile(Y, 99.5, 0) - np.percentile(Y, 0.5, 0)
-    print(f"{len(r.images)} images, {len(r.points3D)} points; principal extents {np.round(ext, 1)} m -> {out}")
+    ext = np.percentile(Y, 99.5, 0) - np.percentile(Y, 0.5, 0)   # ignores stray sparse points
+    print(f"{len(r.images)} images, {len(r.points3D)} points; extents along principal axes "
+          f"{np.round(ext, 1)} m (sparse points, approximate) -> {out}")
 
 
 if __name__ == "__main__":

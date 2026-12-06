@@ -30,7 +30,7 @@ The video is a time-lapse: each spacecraft image is held for about six video fra
 | Reprojection error | 0.55 px mean, 397,609 sparse points |
 | Cameras | One SIMPLE_RADIAL camera per focus setting (F3, F4, F5). The focal length came out at about 18,200 px, a 6.4° field of view, for all three. |
 | Scale | From the overlay range on the 300 m frames. The other range bands then agree with the overlay: 97.7 vs 99 m, 31.3 vs 34 m, 19.4 vs 19.5 m. |
-| Size | About 22 × 20 × 23 m overall; 19 to 21 m between the 0.5th and 99.5th percentiles along each principal axis. Press reports of Tianwen-2's first images put the asteroid at roughly 16 to 20 m across. |
+| Size | About 30 × 19.5 × 13.8 m along the principal axes of the mesh, and 30 m from tip to tip. The dense points reach both tips (29.96 m along the long axis), so the mesh is not extending them, though the tips are sparser because they were only seen from far away. Press reports of Tianwen-2's first images put the asteroid at roughly 16 to 20 m across, which matches the middle axis here. |
 | Dense cloud | 47.6 M points with colour and normals. All lie within 18.2 m of the centre. |
 | Mesh | Poisson, depth 12: 68.3 M faces after removing small fragments, with 2 M and 250 k face copies. A COLMAP Delaunay mesh (4.0 M faces) is also produced. |
 | Coverage | About 99% of directions from the centre have surface points. A small patch near one end of the spin axis was never seen, so the Poisson surface there is interpolated. |

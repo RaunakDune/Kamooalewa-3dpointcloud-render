@@ -4,3 +4,4 @@ opencv-python
 pycolmap>=4.0
 pymeshlab
 matplotlib
+trimesh
