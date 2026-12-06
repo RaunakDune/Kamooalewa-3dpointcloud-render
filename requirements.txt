@@ -1,0 +1,6 @@
+# Steps 1-7 and 9-10 (Python 3.10+). Steps 1-3 also need ffmpeg and tesseract on PATH.
+numpy
+opencv-python
+pycolmap>=4.0
+pymeshlab
+matplotlib

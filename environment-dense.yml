@@ -1,0 +1,11 @@
+# Step 8 (dense stereo) needs a CUDA build of the COLMAP command-line tool.
+# micromamba create -f environment-dense.yml
+# On a machine whose driver reports an older CUDA, prefix with CONDA_OVERRIDE_CUDA=12.4
+name: kamo-dense
+channels:
+  - conda-forge
+dependencies:
+  - colmap=*=*cuda*
+  - python=3.11
+  - numpy
+  - opencv

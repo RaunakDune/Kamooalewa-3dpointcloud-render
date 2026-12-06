@@ -1,0 +1,7 @@
+# Working data: video, frames, masks, COLMAP databases and models, meshes
+work/
+*.mp4
+*.ply
+*.db
+*.bin
+__pycache__/
